@@ -78,8 +78,6 @@ Worked with conversation traces, tool calls, and scenario-based evaluations to p
 
 </details>
 
-<img src="assets/ultima-linha.svg" width="100%" alt="Coding activity this year. A golden quill marks each active day with a dot.">
-
 ---
 
 <sub>✧ Away from code, I’m partial to philosophy, psychology, the occasional rabbit hole, and a train of thought that doesn’t always stay on the tracks.</sub>
