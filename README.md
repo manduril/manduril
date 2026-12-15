@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbita-dark.svg"><img src="assets/orbita-light.svg" width="100%" alt="Matheus Duarte — AI Agents &amp; Evaluation"></picture>
+<img src="assets/brasas-de-erebor.svg" width="100%" alt="Matheus Duarte — AI Agents &amp; Evaluation">
 
 **AI Engineer** · Brazil
 
@@ -11,11 +11,18 @@
 
 ---
 
-I build AI agents, and a good chunk of my work goes into figuring out how to get better answers, get them faster, and keep costs down. I work with RAG, tool orchestration, model routing, and automated evals. I’m pretty big on observability, too. I like knowing what’s going on under the hood, where we’re spending time and money, and what we can do about it.
+I build AI agents, and a good chunk of my work goes into figuring out how to get better answers, get them faster, and keep costs down.
+
+<details>
+<summary><strong>How I build and evaluate agents</strong></summary>
+
+I work with RAG, tool orchestration, model routing, and automated evals. I’m pretty big on observability, too. I like knowing what’s going on under the hood, where we’re spending time and money, and what we can do about it.
 
 Lately, I’ve been working with specialized models like Jev (and Clef) to handle some of the decisions along the way. There’s no sense in having a large language model do the heavy lifting when a smaller one can get the job done just as well.
 
 **In short**: I keep a close eye on what’s coming out in the AI space. Whenever something looks promising, I put it through its paces and see how well it holds up in real-world scenarios.
+
+</details>
 
 ### Selected work
 
