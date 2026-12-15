@@ -3,13 +3,11 @@
 **AI Engineer** · Brazil  
 [LinkedIn](https://www.linkedin.com/in/matheus-duarte-6bb16116a/) · [matheus.s.duarte@proton.me](mailto:matheus.s.duarte@proton.me)
 
-I build AI agents, and a good chunk of my work goes into figuring out how to get better answers, get them faster, and keep costs down.
+I build AI agents, and a good chunk of my work goes into figuring out how to get better answers, get them faster, and keep costs down. I work with RAG, tool orchestration, model routing, and automated evals. I’m pretty big on observability, too. I like knowing what’s going on under the hood, where we’re spending time and money, and what we can do about it.
 
-I work with RAG, tool orchestration, model routing, and automated evals. I’m pretty big on observability, too. I like knowing what’s going on under the hood, where we’re spending time and money, and what we can do about it.
+Lately, I’ve been working with specialized models like Jev (and Clef) to handle some of the decisions along the way. There’s no sense in having a large language model do the heavy lifting when a smaller one can get the job done just as well.
 
-Lately, I’ve been working with specialized models like JEV and CLEF to handle some of the decisions along the way. There’s no sense in having a large language model do the heavy lifting when a smaller one can get the job done just as well.
-
-I keep a close eye on what’s coming out in the AI space. Whenever something looks promising, I put it through its paces and see how well it holds up in real-world scenarios.
+**In short**: I keep a close eye on what’s coming out in the AI space. Whenever something looks promising, I put it through its paces and see how well it holds up in real-world scenarios.
 
 ### Selected work
 
