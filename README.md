@@ -78,7 +78,7 @@ Worked with conversation traces, tool calls, and scenario-based evaluations to p
 
 </details>
 
-<img src="assets/coding-activity.svg" width="100%" alt="Coding activity this year. A golden quill marks each active day with a dot.">
+<img src="assets/ultima-linha.svg" width="100%" alt="Coding activity this year. A golden quill marks each active day with a dot.">
 
 ---
 

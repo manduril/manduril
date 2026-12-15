@@ -31,7 +31,7 @@ const counts = Array.from({length: days}, (_, i) =>
   byDate.get(new Date(Date.UTC(year, 0, i + 1)).toISOString().slice(0, 10))
 )
 // Fail on missing dates rather than overwriting the last good chart with an incomplete year.
-writeFileSync('assets/coding-activity.svg', manuscript(year, counts))
+writeFileSync('assets/ultima-linha.svg', manuscript(year, counts))
 
 function manuscript(year, counts) {
   const length = (Date.UTC(year + 1, 0, 1) - Date.UTC(year, 0, 1)) / 86400000
@@ -71,7 +71,7 @@ function manuscript(year, counts) {
   const contributions = total === 1 ? 'contribution' : 'contributions'
   return `<svg xmlns="http://www.w3.org/2000/svg" width="920" height="250" viewBox="0 0 920 250" role="img" aria-labelledby="title desc">
 <title id="title">Coding activity · ${total} ${contributions} in ${year}</title>
-<desc id="desc">A golden quill. Each gold dot marks one of ${active} active day${active === 1 ? '' : 's'} from January 1 through ${new Date(Date.UTC(year, 0, counts.length)).toISOString().slice(0,10)}. Larger dots indicate more contributions.</desc>
+<desc id="desc">A golden quill with one gold dot per active day. ${active} active day${active === 1 ? '' : 's'} from January 1 through ${new Date(Date.UTC(year, 0, counts.length)).toISOString().slice(0,10)}. Larger dots indicate more contributions.</desc>
 <style>
 text{font-family:Consolas,'Liberation Mono',monospace;letter-spacing:2.3px}
 .serif{font-family:Georgia,'Times New Roman',serif;letter-spacing:0}

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="250" viewBox="0 0 920 250" role="img" aria-labelledby="title desc">
 <title id="title">Coding activity · 15 contributions in 2026</title>
-<desc id="desc">A golden quill. Each gold dot marks one of 1 active day from January 1 through 2026-12-15. Larger dots indicate more contributions.</desc>
+<desc id="desc">A golden quill with one gold dot per active day. 1 active day from January 1 through 2026-12-15. Larger dots indicate more contributions.</desc>
 <style>
 text{font-family:Consolas,'Liberation Mono',monospace;letter-spacing:2.3px}
 .serif{font-family:Georgia,'Times New Roman',serif;letter-spacing:0}
