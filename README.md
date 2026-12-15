@@ -37,4 +37,4 @@ Lately, I’ve been working with specialized models like Jev (and Clef) to handl
 
 ---
 
-<sub>✧ Away from code, I read Tolkien, A Song of Ice and Fire and Tower of God.</sub>
+<sub>✧ Away from code, I’m partial to philosophy, psychology, the occasional rabbit hole, and a train of thought that doesn’t always stay on the tracks.</sub>
