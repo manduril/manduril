@@ -23,9 +23,17 @@ Lately, I’ve been working with specialized models like Jev (and Clef) to handl
 
 ### Tools I use
 
+| Area | Technologies & Practices |
+| :--- | :--- |
+| Languages | Python, TypeScript, SQL |
+| AI & agent frameworks | Google ADK, LangChain, LiteLLM, OpenAI SDK |
 | Retrieval & search | Semantic search, hybrid retrieval, reranking, metadata filtering, RAG |
 | Vector databases & indexing | pgvector, Pinecone, ChromaDB, OpenSearch |
-| Data engineering | PostgreSQL, SQL, ETL pipelines, data validation, schema design |
+| Data engineering | PostgreSQL, ETL pipelines, data validation, schema design |
+| Inference optimization | Model routing, intent classification, classification models |
+| Evaluation & observability | Langfuse, LangSmith, Evals(adk, openai Evals), CloudWatch |
+| Cloud & infrastructure | AWS Lambda, ECS, SQS FIFO, API Gateway, RDS... |
+| Development & tooling | Docker, Terraform, LocalStack, Git, Linux |
 
 ---
 
