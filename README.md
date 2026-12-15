@@ -78,6 +78,8 @@ Worked with conversation traces, tool calls, and scenario-based evaluations to p
 
 </details>
 
+<img src="assets/coding-activity.svg" width="100%" alt="Coding activity this year. Gold ticks mark days with contributions, and the diamond marks the latest update.">
+
 ---
 
 <sub>✧ Away from code, I’m partial to philosophy, psychology, the occasional rabbit hole, and a train of thought that doesn’t always stay on the tracks.</sub>

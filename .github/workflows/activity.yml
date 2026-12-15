@@ -1,0 +1,32 @@
+name: Refresh coding activity
+on:
+  schedule:
+    - cron: '37 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render the calendar
+        run: node .github/activity.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Publish changes
+        run: |
+          git add -- assets/coding-activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh coding activity'
+          git push origin HEAD:main
