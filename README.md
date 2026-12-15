@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img src="assets/banner-light.png" width="580" alt="Matheus Duarte — AI Agents &amp; Evaluation"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbita-dark.svg"><img src="assets/orbita-light.svg" width="100%" alt="Matheus Duarte — AI Agents &amp; Evaluation"></picture>
 
 **AI Engineer** · Brazil
 
@@ -19,17 +19,43 @@ Lately, I’ve been working with specialized models like Jev (and Clef) to handl
 
 ### Selected work
 
-- **Production AI agents** — Built WhatsApp agents with Google ADK, integrating AWS API Gateway, SQS FIFO, Lambda, and PostgreSQL to handle asynchronous conversations, preserve message ordering, and maintain session state across interactions.
+<details>
+<summary><strong>Production AI agents</strong></summary>
 
-- **Commercial decision-making** — Developed a sales agent for a major telecom provider, combining customer profiles, offer eligibility, pricing constraints, and negotiation rules. Kept commercial calculations and acceptance validation deterministic while letting the LLM handle the conversation.
+Built WhatsApp agents with Google ADK, integrating AWS API Gateway, SQS FIFO, Lambda, and PostgreSQL to handle asynchronous conversations, preserve message ordering, and maintain session state across interactions.
 
-- **Context-aware recommendations** — Built a recommendation engine for a Brazilian football club that weighs user intent, sentiment, campaign priorities, and interaction history to decide when to introduce sponsored content, recommend products, or simply stay out of the conversation.
+</details>
 
-- **Inference optimization** — Explored lightweight classifiers such as Jev  and Clef for intent detection, tool selection, and model routing. Benchmarked different approaches to see where smaller models could cut latency and inference costs without sacrificing response quality.
+<details>
+<summary><strong>Commercial decision-making</strong></summary>
 
-- **Agent evaluation and observability** — Worked with conversation traces, tool calls, and scenario-based evaluations to pinpoint where agents went wrong, distinguish retrieval failures from reasoning errors, and assess how changes to prompts, models, and tools affected performance.
+Developed a sales agent for a major telecom provider, combining customer profiles, offer eligibility, pricing constraints, and negotiation rules. Kept commercial calculations and acceptance validation deterministic while letting the LLM handle the conversation.
 
-### Tools I use
+</details>
+
+<details>
+<summary><strong>Context-aware recommendations</strong></summary>
+
+Built a recommendation engine for a Brazilian football club that weighs user intent, sentiment, campaign priorities, and interaction history to decide when to introduce sponsored content, recommend products, or simply stay out of the conversation.
+
+</details>
+
+<details>
+<summary><strong>Inference optimization</strong></summary>
+
+Explored lightweight classifiers such as Jev  and Clef for intent detection, tool selection, and model routing. Benchmarked different approaches to see where smaller models could cut latency and inference costs without sacrificing response quality.
+
+</details>
+
+<details>
+<summary><strong>Agent evaluation and observability</strong></summary>
+
+Worked with conversation traces, tool calls, and scenario-based evaluations to pinpoint where agents went wrong, distinguish retrieval failures from reasoning errors, and assess how changes to prompts, models, and tools affected performance.
+
+</details>
+
+<details>
+<summary><strong>Tools I use</strong></summary>
 
 | Area | Technologies & Practices |
 | :--- | :--- |
@@ -42,6 +68,8 @@ Lately, I’ve been working with specialized models like Jev (and Clef) to handl
 | Evaluation & observability | Langfuse, LangSmith, Evals(adk, openai Evals), CloudWatch |
 | Cloud & infrastructure | AWS Lambda, ECS, SQS FIFO, API Gateway, RDS... |
 | Development & tooling | Docker, Terraform, LocalStack, Git, Linux |
+
+</details>
 
 ---
 
