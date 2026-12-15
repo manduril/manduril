@@ -11,9 +11,15 @@ Lately, I’ve been working with specialized models like Jev (and Clef) to handl
 
 ### Selected work
 
-- **WhatsApp assistants** — Connected agents to messaging channels and backend APIs so people can look up information and complete tasks in a conversation.
-- **Sales analytics** — Built data collection and validation pipelines, then used retrieval-augmented generation (RAG) to let people ask questions about sales in plain language.
-- **Agent evaluation** — Analyzed conversations, measured response quality and traced failures across model calls and integrations.
+- **Production AI agents** — Built WhatsApp agents with Google ADK, integrating AWS API Gateway, SQS FIFO, Lambda, and PostgreSQL to handle asynchronous conversations, preserve message ordering, and maintain session state across interactions.
+
+- **Commercial decision-making** — Developed a sales agent for a major telecom provider, combining customer profiles, offer eligibility, pricing constraints, and negotiation rules. Kept commercial calculations and acceptance validation deterministic while letting the LLM handle the conversation.
+
+- **Context-aware recommendations** — Built a recommendation engine for a Brazilian football club that weighs user intent, sentiment, campaign priorities, and interaction history to decide when to introduce sponsored content, recommend products, or simply stay out of the conversation.
+
+- **Inference optimization** — Explored lightweight classifiers such as JEV and CLEF for intent detection, tool selection, and model routing. Benchmarked different approaches to see where smaller models could cut latency and inference costs without sacrificing response quality.
+
+- **Agent evaluation and observability** — Worked with conversation traces, tool calls, and scenario-based evaluations to pinpoint where agents went wrong, distinguish retrieval failures from reasoning errors, and assess how changes to prompts, models, and tools affected performance.
 
 ### Tools I use
 
