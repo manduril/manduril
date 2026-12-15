@@ -82,8 +82,8 @@ function horizon(year, counts) {
     `<g transform="translate(${326+i*80} 264)">${stroke('M0 3v-'+(10+i*4),colors[i+2],5)}<text x="9" y="3" text-anchor="start">${s}</text></g>`
   ).join('')
   return `<svg xmlns="http://www.w3.org/2000/svg" width="920" height="296" viewBox="0 0 920 296" role="img" aria-labelledby="title desc">
-<title id="title">Coding activity · ${total} contributions in ${year}</title>
-<desc id="desc">January through December, one tick per day. Gold bars show daily contributions. The diamond marks ${new Date(start + (counts.length - 1) * day).toISOString().slice(0,10)}. ${active} active days.</desc>
+<title id="title">Coding activity · ${total} contribution${total===1?'':'s'} in ${year}</title>
+<desc id="desc">January through December, one tick per day. Gold bars show daily contributions. The diamond marks ${new Date(start + (counts.length - 1) * day).toISOString().slice(0,10)}. ${active} active day${active===1?'':'s'}.</desc>
 <style>
 text{font-family:Consolas,'Liberation Mono',monospace}
 .month{font-size:19px;letter-spacing:1.5px;font-weight:bold}
