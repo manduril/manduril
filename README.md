@@ -1,7 +1,15 @@
-# Matheus Duarte
+<div align="center">
 
-**AI Engineer** · Brazil  
-[LinkedIn](https://www.linkedin.com/in/matheus-duarte-6bb16116a/) · [matheus.s.duarte@proton.me](mailto:matheus.s.duarte@proton.me)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img src="assets/banner-light.png" width="580" alt="Matheus Duarte — AI Agents &amp; Evaluation"></picture>
+
+**AI Engineer** · Brazil
+
+<a href="https://www.linkedin.com/in/matheus-duarte-6bb16116a/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.png"><img src="assets/linkedin-light.png" width="98" alt="LinkedIn"></picture></a>
+<a href="mailto:matheus.s.duarte@proton.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.png"><img src="assets/email-light.png" width="229" alt="matheus.s.duarte@proton.me"></picture></a>
+
+</div>
+
+---
 
 I build AI agents, and a good chunk of my work goes into figuring out how to get better answers, get them faster, and keep costs down. I work with RAG, tool orchestration, model routing, and automated evals. I’m pretty big on observability, too. I like knowing what’s going on under the hood, where we’re spending time and money, and what we can do about it.
 
