@@ -17,19 +17,16 @@ Lately, I’ve been working with specialized models like Jev (and Clef) to handl
 
 - **Context-aware recommendations** — Built a recommendation engine for a Brazilian football club that weighs user intent, sentiment, campaign priorities, and interaction history to decide when to introduce sponsored content, recommend products, or simply stay out of the conversation.
 
-- **Inference optimization** — Explored lightweight classifiers such as JEV and CLEF for intent detection, tool selection, and model routing. Benchmarked different approaches to see where smaller models could cut latency and inference costs without sacrificing response quality.
+- **Inference optimization** — Explored lightweight classifiers such as Jev  and Clef for intent detection, tool selection, and model routing. Benchmarked different approaches to see where smaller models could cut latency and inference costs without sacrificing response quality.
 
 - **Agent evaluation and observability** — Worked with conversation traces, tool calls, and scenario-based evaluations to pinpoint where agents went wrong, distinguish retrieval failures from reasoning errors, and assess how changes to prompts, models, and tools affected performance.
 
 ### Tools I use
 
-| Area | Tools |
-| --- | --- |
-| Agents & APIs | Python, Rust, Google ADK, LangGraph, MCP |
-| Search & data | SQL, PostgreSQL, pgvector, Pinecone |
-| Infrastructure | Docker, AWS |
-| Observability | OpenTelemetry, Langfuse, CloudWatch |
+| Retrieval & search | Semantic search, hybrid retrieval, reranking, metadata filtering, RAG |
+| Vector databases & indexing | pgvector, Pinecone, ChromaDB, OpenSearch |
+| Data engineering | PostgreSQL, SQL, ETL pipelines, data validation, schema design |
 
 ---
 
-<sub>✧ My handle is a nod to Glorfindel of Gondolin. Away from code, I read Tolkien, A Song of Ice and Fire and Tower of God.</sub>
+<sub>✧ Away from code, I read Tolkien, A Song of Ice and Fire and Tower of God.</sub>
