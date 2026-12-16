@@ -36,14 +36,14 @@ Built WhatsApp agents with any SDK, integrating with GCP (and AWS) to handle asy
 <details>
 <summary><strong>Commercial decision-making</strong></summary>
 
-Developed a sales agent for a major telecom provider, combining customer profiles, offer eligibility, pricing constraints, and negotiation rules. Kept commercial calculations and acceptance validation deterministic while letting the LLM handle the conversation.
+Worked on how conversational agents decide what to recommend, if anything. A lot of that came down to keeping track of what people had already told the agent. Something can tick all the right boxes on paper and still be the very thing someone ruled out a few messages back.
 
 </details>
 
 <details>
 <summary><strong>Context-aware recommendations</strong></summary>
-
-Built a recommendation engine for a Brazilian football club that weighs user intent, sentiment, campaign priorities, and interaction history to decide when to introduce sponsored content, recommend products, or simply stay out of the conversation.
+  
+Worked on how conversational agents decide what to recommend, if anything. A lot of that came down to keeping track of what people had already told the agent. Something can tick all the right boxes on paper and still be the very thing someone ruled out a few messages back.
 
 </details>
 
