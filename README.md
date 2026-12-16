@@ -29,7 +29,7 @@ Lately, I’ve been working with specialized models like Jev (and Clef) to handl
 <details>
 <summary><strong>Production AI agents</strong></summary>
 
-Built WhatsApp agents with Google ADK, integrating AWS API Gateway, SQS FIFO, Lambda, and PostgreSQL to handle asynchronous conversations, preserve message ordering, and maintain session state across interactions.
+Built WhatsApp agents with any SDK, integrating with GCP (and AWS) to handle asynchronous conversations, preserve message ordering, and maintain session state across interactions.
 
 </details>
 
@@ -66,14 +66,14 @@ Worked with conversation traces, tool calls, and scenario-based evaluations to p
 
 | Area | Technologies & Practices |
 | :--- | :--- |
-| Languages | Python, TypeScript, SQL |
+| Languages | Python, Rust, SQL |
 | AI & agent frameworks | Google ADK, LangChain, LiteLLM, OpenAI SDK |
 | Retrieval & search | Semantic search, hybrid retrieval, reranking, metadata filtering, RAG |
 | Vector databases & indexing | pgvector, Pinecone, ChromaDB, OpenSearch |
 | Data engineering | PostgreSQL, ETL pipelines, data validation, schema design |
 | Inference optimization | Model routing, intent classification, classification models |
 | Evaluation & observability | Langfuse, LangSmith, Evals(adk, openai Evals), CloudWatch |
-| Cloud & infrastructure | AWS Lambda, ECS, SQS FIFO, API Gateway, RDS... |
+| Cloud & infrastructure | AWS Lambda, EC2, SQS, API Gateway... |
 | Development & tooling | Docker, Terraform, LocalStack, Git, Linux |
 
 </details>
