@@ -41,13 +41,6 @@ Worked on how conversational agents decide what to recommend, if anything. A lot
 </details>
 
 <details>
-<summary><strong>Context-aware recommendations</strong></summary>
-  
-Worked on how conversational agents decide what to recommend, if anything. A lot of that came down to keeping track of what people had already told the agent. Something can tick all the right boxes on paper and still be the very thing someone ruled out a few messages back.
-
-</details>
-
-<details>
 <summary><strong>Inference optimization</strong></summary>
 
 Explored lightweight classifiers such as Jev  and Clef for intent detection, tool selection, and model routing. Benchmarked different approaches to see where smaller models could cut latency and inference costs without sacrificing response quality.
